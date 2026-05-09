@@ -57,7 +57,11 @@ const features = [
 
 export function FeatureCards() {
   return (
-    <section id="features" className="px-4 py-20 sm:px-6 lg:px-8">
+    <section
+      id="features"
+      className="relative overflow-hidden px-4 py-16 sm:px-6 sm:py-18 lg:px-8"
+    >
+      <div className="absolute right-0 top-10 -z-10 h-72 w-72 rounded-full bg-cyan-500/[0.055] blur-3xl" />
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="What StackSave reviews"
@@ -65,17 +69,17 @@ export function FeatureCards() {
           description="Startups move fast, trial tools freely, and ship AI features quickly. StackSave brings the spending picture back into focus."
         />
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((feature) => {
             const Icon = feature.icon;
 
             return (
               <Card
                 key={feature.title}
-                className="rounded-md border-border/80 bg-card/80 py-5 shadow-sm transition-colors hover:border-emerald-500/35"
+                className="rounded-md border-border/75 bg-card/85 py-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/35 hover:bg-card hover:shadow-xl hover:shadow-foreground/[0.07]"
               >
-                <CardHeader className="gap-4 px-5">
-                  <div className="flex size-10 items-center justify-center rounded-md border border-border bg-background">
+                <CardHeader className="gap-5 px-5">
+                  <div className="flex size-11 items-center justify-center rounded-md border border-emerald-500/20 bg-gradient-to-br from-emerald-500/12 to-cyan-500/8 shadow-sm transition-transform duration-300 group-hover/card:-translate-y-0.5">
                     <Icon className="size-5 text-emerald-600 dark:text-emerald-400" />
                   </div>
                   <div>
@@ -86,7 +90,7 @@ export function FeatureCards() {
                   </div>
                 </CardHeader>
                 <CardContent className="px-5">
-                  <div className="h-1.5 rounded-full bg-gradient-to-r from-emerald-500 via-cyan-500 to-amber-400 opacity-80" />
+                  <div className="h-1 rounded-full bg-gradient-to-r from-emerald-500 via-cyan-500 to-amber-400 opacity-60 transition-opacity duration-300 group-hover/card:opacity-100" />
                 </CardContent>
               </Card>
             );

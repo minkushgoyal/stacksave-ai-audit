@@ -23,10 +23,10 @@ export function SectionHeading({
       <p className="text-sm font-medium text-emerald-600 dark:text-emerald-400">
         {eyebrow}
       </p>
-      <h2 className="mt-3 text-3xl font-semibold text-balance text-foreground sm:text-4xl">
+      <h2 className="mt-3 text-3xl font-semibold leading-tight text-balance text-foreground sm:text-[2.35rem]">
         {title}
       </h2>
-      <p className="mt-4 text-base leading-7 text-muted-foreground sm:text-lg">
+      <p className="mt-4 text-base leading-7 text-muted-foreground">
         {description}
       </p>
     </div>
